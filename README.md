@@ -4,7 +4,7 @@ Strategia czasu rzeczywistego / rogue-lite o wojnie grzybni pod ziemią. Jeden p
 
 https://nonahex-4.github.io/mycellar-network/
 
-<img width="1472" height="814" alt="image" src="https://github.com/user-attachments/assets/236923fb-3fdd-4d29-b10c-782810f01718" />
+<img width="1470" height="814" alt="image" src="https://github.com/user-attachments/assets/75340d49-bb71-47a3-8e26-81d5a03710c5" />
 
 ## Czym jest
 Malujesz myszą sieć grzybni, kierujesz wodę i minerały do drzew, zamieniasz cukry na ekspansję i rozbijasz trzy frakcje AI. W każdym przebiegu zbierasz stackowalne mutacje i synergie oraz walczysz z bossami. Postęp meta przechodzi między przebiegami.
